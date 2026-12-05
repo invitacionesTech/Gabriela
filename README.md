@@ -19,6 +19,10 @@ Edita los campos de `config.js`. Cada dato aparece en cuanto se completa.
 2. En el repositorio, abre **Settings → Pages**. Selecciona **Deploy from a branch**, elige la rama que contiene los archivos y la carpeta **/ (root)**. Guarda los cambios.
 3. Cuando aparezca la URL de Pages, ábrela desde el móvil y comprueba los detalles, **Compartir** y el RSVP. Comparte esa URL con tus invitados.
 
+### Foto al compartir por WhatsApp
+
+La vista previa está en las etiquetas Open Graph del encabezado de `index.html`. La foto elegida es `adornos/img4.jpeg`. Al conocer la dirección pública definitiva, usa esa dirección completa en `og:url` y la URL HTTPS completa de la foto en `og:image`, incluida la carpeta del repositorio si corresponde. Para comprobarla, pega el enlace publicado en el campo de mensaje de WhatsApp y espera a que cargue la tarjeta.
+
 ## Añadir fotos, video y música
 
 Crea una carpeta `media` dentro del proyecto, coloca allí tus archivos y súbela junto con la invitación. En `config.js` puedes usar rutas como estas:
