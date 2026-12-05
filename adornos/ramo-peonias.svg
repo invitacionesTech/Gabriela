@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 350">
+  <defs>
+    <radialGradient id="petalo"><stop stop-color="#853d55"/><stop offset=".53" stop-color="#d9aeb5"/><stop offset="1" stop-color="#efdfd8"/></radialGradient>
+    <radialGradient id="marfil"><stop stop-color="#c6a15b"/><stop offset=".45" stop-color="#e7d4c4"/><stop offset="1" stop-color="#f4eae3"/></radialGradient>
+    <g id="peonia" fill="url(#petalo)" stroke="#853d55" stroke-width="1">
+      <path d="M0 0C-17-6-35-25-30-45c14-13 31 0 33 22 1-25 14-39 31-29 12 17-2 40-22 49 20-13 45-13 50 4 1 19-24 29-50 15 22 18 26 43 8 49-17 4-31-13-30-40-5 25-24 39-38 28-12-13-2-31 20-41-26 9-47 2-48-15 0-18 24-25 45-12z"/>
+      <path d="M0 3c-23-28-26-45-9-47 13 1 19 10 18 25 11-14 24-13 30-1 4 11-7 21-22 27 18 4 26 15 20 26-8 12-22 3-32-11-2 16-12 25-24 19-9-7-7-21 4-31-20 6-29-4-25-15 5-11 23-9 40 8z"/>
+      <path d="M-12 8Q-21-5-9-10 1-11 6-1q10-9 17 0 4 11-7 14L3 24q-12-1-15-16z" fill="#853d55"/>
+      <circle r="4" cx="5" cy="8" fill="#e7d4c4"/>
+    </g>
+    <g id="flor" fill="url(#marfil)" stroke="#a88957" stroke-width="1">
+      <path d="M0 0C-29-19-9-39 3-16c11-28 33-10 16 8 27-2 29 21 4 20 15 20-11 33-20 11-14 21-36 6-24-12-28-1-23-26 1-19z"/><circle r="7" fill="#c6a15b"/>
+    </g>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="M30 342C86 270 82 176 36 63m14 268c59-62 99-138 123-240M46 336c79-27 141-75 220-78M45 341c94-28 88-104 160-148M36 315C25 243 50 186 112 106" stroke="#927345" stroke-width="2.5"/>
+    <path d="M112 290c16-61 63-102 117-127m-162 58q-14-60-40-92m156 148q63-39 106-24" stroke="#c6a15b" stroke-width="1.5"/>
+  </g>
+  <g fill="#c6a15b" stroke="#86683e" stroke-width="1">
+    <path d="M79 252c-37-21-45-43-46-72 27 18 51 45 46 72zm18-27c25-14 62-12 84-33-6 33-44 49-84 33zM54 150C32 138 19 111 17 84c24 16 44 39 37 66zm14 30c27-16 39-44 40-61-25 6-43 30-40 61zm74 59c29 13 58 9 79-7-28-11-57-8-79 7zm32 42c35 11 69 8 89-10-31-8-62-5-89 10z"/>
+    <path fill="#d2b785" d="M126 170c0-23 19-44 38-56-2 29-12 46-38 56zm-26 138c25 15 48 16 74 6-22-14-46-18-74-6zm82-85c33-3 55-18 61-40-30 7-53 21-61 40z"/>
+  </g>
+  <use href="#peonia" transform="translate(99 192) scale(1.15) rotate(-17)"/>
+  <use href="#peonia" transform="translate(164 119) scale(.59) rotate(16)"/>
+  <use href="#peonia" transform="translate(217 254) scale(.48)"/>
+  <use href="#flor" transform="translate(36 63) rotate(-10)"/>
+  <use href="#flor" transform="translate(214 181) scale(.78)"/>
+  <use href="#flor" transform="translate(50 278) scale(.76)"/>
+  <use href="#flor" transform="translate(278 248) scale(.52)"/>
+  <g fill="#aa7485"><circle cx="229" cy="163" r="5"/><circle cx="235" cy="156" r="3"/><circle cx="25" cy="125" r="4"/><circle cx="291" cy="253" r="3"/></g>
+</svg>

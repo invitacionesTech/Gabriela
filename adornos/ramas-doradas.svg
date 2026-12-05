@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 86">
+  <defs>
+    <g id="rama">
+      <path d="M117 49C91 66 67 30 14 45m34-5c-10-5-13-12-15-21m35 24q-11-11-8-24m26 32q0-12-6-24M66 44q-16 9-27 8m53 1q-16 8-26 6" fill="none" stroke="#927345" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M34 28c-6-1-10-6-10-12 6 2 10 6 10 12zm27 0c3-7 3-13-2-18-4 6-3 12 2 18zm21 7c2-8 1-13-5-17-3 7 0 13 5 17zM52 49c-8-1-15 2-20 8 9 2 16-2 20-8zm26 7c-9-1-16 1-20 8 9 2 17-2 20-8z" fill="#c6a15b"/>
+      <g fill="#853d55"><circle cx="15" cy="45" r="2.9"/><circle cx="25" cy="42" r="2"/><circle cx="99" cy="48" r="2.5"/></g>
+    </g>
+  </defs>
+  <use href="#rama"/><use href="#rama" transform="translate(250) scale(-1 1)"/>
+  <path d="M125 34q3 12 12 15-9 3-12 15-3-12-12-15 9-3 12-15z" fill="#927345"/>
+</svg>
